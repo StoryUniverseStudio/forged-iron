@@ -32,6 +32,8 @@ If your model has these point attributes, from 0 to 1, the iron responds to them
 | `cavity` | Dark rust pits |
 | `grime` | Dirt, and the rust rings from Nail rust |
 
+Notes for AI agents are in [AGENTS.md](AGENTS.md).
+
 ## Textures
 
 The image files in `maps` are unchanged. Their colours are adjusted in the material.
@@ -60,5 +62,6 @@ The 8K images are unchanged. The smaller sizes were made from them.
 
 ## Versions
 
+- **1.1.1:** notes for AI agents
 - **1.1.0:** 4K and 1K versions, and dark pits
 - **1.0.0:** first version
