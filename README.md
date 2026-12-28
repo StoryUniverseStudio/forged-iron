@@ -32,7 +32,7 @@ If your model has these point attributes, from 0 to 1, the iron responds to them
 | `cavity` | Dark rust pits |
 | `grime` | Dirt, and the rust rings from Nail rust |
 
-Notes for AI agents are in [AGENTS.md](AGENTS.md).
+Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and texture sources are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
 
 ## Textures
 
@@ -62,6 +62,7 @@ The 8K images are unchanged. The smaller sizes were made from them.
 
 ## Versions
 
+- **1.1.2:** adds asset.json, which lists the version and what this needs
 - **1.1.1:** notes for AI agents
 - **1.1.0:** 4K and 1K versions, and dark pits
 - **1.0.0:** first version

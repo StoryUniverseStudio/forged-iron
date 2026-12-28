@@ -1,0 +1,23 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.0.0/asset.schema.json",
+  "schema": 1,
+  "name": "forged-iron",
+  "title": "Forged iron",
+  "description": "A dark, blacksmith-forged iron material with light rust, for Blender and Cycles.",
+  "version": "1.1.2",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/forged-iron",
+  "blender": {
+    "tested": "5.3"
+  },
+  "sources": [
+    {
+      "title": "Metal 021",
+      "author": "ambientCG",
+      "url": "https://ambientcg.com/a/Metal021",
+      "license": "CC0-1.0",
+      "download": "https://ambientcg.com/get?file=Metal021_8K-JPG.zip"
+    }
+  ]
+}
