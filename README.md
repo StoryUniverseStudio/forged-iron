@@ -2,19 +2,35 @@
 
 A dark, blacksmith-forged iron material with light rust, for Blender and Cycles.
 
-![Forged iron](images/preview.jpg)
+![Forged iron on flat and bent straps](images/preview.jpg)
 
-## What's inside
+## Files
 
-- **Forged iron:** the material
-- **Nail rust:** a geometry nodes effect that adds a thin rusty ring where nails or rivets meet the iron
+| File | Textures |
+|---|---|
+| `Forged iron.blend` | 8K, for close-ups |
+| `Forged iron - 4K.blend` | 4K |
+| `Forged iron - 1K.blend` | 1K, for backgrounds |
+
+Each has the same material, **Forged iron**, and a geometry nodes effect, **Nail rust**, that adds a thin rusty ring where nails or rivets meet the iron. Keep the `maps` folder beside the files.
 
 ## How to use it
 
-1. Link or append **Forged iron** from `Forged iron.blend`, and keep the `maps` folder beside the file.
-2. Give your mesh a UV map called `UVMap`, scaled so that 1 UV unit is 1 metre. The texture repeats every 34 cm. The maker doesn't give a real-world size, so that was chosen by eye.
-3. For worn, brighter edges, add a point attribute called `wear`, from 0 to 1.
-4. For rust around nails, add a Geometry Nodes modifier with **Nail rust** and choose the collection that holds the nails.
+1. Link or append **Forged iron** from one of the files.
+2. Give your model a UV map called `UVMap`, scaled so that 1 UV unit is 1 metre. The texture repeats every 34 cm, a size chosen by eye.
+3. For rust around nails, add a Geometry Nodes modifier with **Nail rust** and choose the collection that holds the nails.
+
+[Metal strap](https://github.com/StoryUniverseStudio/metal-strap) is an adjustable strap that already has everything set up.
+
+### Optional: wear and dirt
+
+If your model has these point attributes, from 0 to 1, the iron responds to them. Without them, you get clean iron.
+
+| Attribute | Shows |
+|---|---|
+| `wear` | Brighter, rubbed edges |
+| `cavity` | Dark rust pits |
+| `grime` | Dirt, and the rust rings from Nail rust |
 
 ## Textures
 
@@ -39,3 +55,10 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 ## Licence
 
 [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). You can copy, change and use this for anything, including commercial work, without asking or giving credit. The full text is in [LICENSE](LICENSE).
+
+The 8K images are unchanged. The smaller sizes were made from them.
+
+## Versions
+
+- **1.1.0:** 4K and 1K versions, and dark pits
+- **1.0.0:** first version
