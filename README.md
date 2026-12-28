@@ -62,6 +62,7 @@ The 8K images are unchanged. The smaller sizes were made from them.
 
 ## Versions
 
+- **1.1.3:** adds tags and a thumbnail to asset.json. The Blender files are the same
 - **1.1.2:** adds asset.json, which lists the version and what this needs
 - **1.1.1:** notes for AI agents
 - **1.1.0:** 4K and 1K versions, and dark pits
