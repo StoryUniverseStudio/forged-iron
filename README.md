@@ -62,6 +62,7 @@ The 8K images are unchanged. The smaller sizes were made from them.
 
 ## Versions
 
+- **1.1.4:** `asset.json` now lists every material and its settings. The materials are the same
 - **1.1.3:** adds tags and a thumbnail to asset.json. The Blender files are the same
 - **1.1.2:** adds asset.json, which lists the version and what this needs
 - **1.1.1:** notes for AI agents
